@@ -90,7 +90,7 @@ export default class extends Controller {
 
   initMap() {
     const mapDiv = this.element.querySelector('#map-container') || this.element
-    this.map = L.map(mapDiv).setView([23.1765, 75.7885], 11);
+    this.map = L.map(mapDiv).setView([23.7045, 76.0215], 16);
 
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '© OpenStreetMap'
