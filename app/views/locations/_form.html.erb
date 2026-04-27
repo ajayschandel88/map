@@ -1,0 +1,69 @@
+<%# <%= form_with(model: location) do |form| %>
+  <%# if location.errors.any? %>
+    <%# <div style="color: red"> %>
+      <%# <h2> %>
+        <%#= pluralize(location.errors.count, "error") %> 
+      <%# </h2> %>
+
+      <%# <ul> %>
+        <%# location.errors.each do |error| %>
+          <%# <li><%#= error.full_message %>
+          <%# </li> %>
+        <%# end %>
+      <%# </ul> %>
+    <%# </div> %>
+  <%# end %>
+
+  <%# <div> %>
+    <%#= form.label :name, style: "display: block" %>
+    <%#= form.text_field :name %>
+  <%# </div> %>
+
+  <%# <div> %>
+    <%#= form.label :address, style: "display: block" %>
+    <%#= form.text_field :address %>
+  <%# </div> %>
+
+  <%# <div> %>
+    <%#= form.label :latitude, style: "display: block" %>
+    <%#= form.text_field :latitude %>
+  <%# </div> %>
+
+  <%# <div> %>
+    <%#= form.label :longitude, style: "display: block" %>
+    <%#= form.text_field :longitude %>
+  <%# </div> %>
+
+  <%# <div> %>
+    <%#= form.submit %>
+  <%# </div> %>
+<%# end %> 
+
+
+
+<%= form_with(model: location) do |form| %>
+  <div class="mb-3">
+    <%= form.label :name, class: "form-label" %>
+    <%= form.text_field :name, class: "form-control", placeholder: "Location name" %>
+  </div>
+
+  <div class="mb-3">
+    <%= form.label :address, class: "form-label" %>
+    <%= form.text_area :address, class: "form-control", placeholder: "Address" %>
+  </div>
+
+  <div class="row">
+    <div class="col">
+      <%= form.label :latitude, class: "form-label" %>
+      <%= form.text_field :latitude, class: "form-control", placeholder: "latitude like 12.34567" %>
+    </div>
+    <div class="col">
+      <%= form.label :longitude, class: "form-label" %>
+      <%= form.text_field :longitude, class: "form-control", placeholder: "longitude like 12.34567" %>
+    </div>
+  </div>
+
+  <div class="mt-4">
+    <%= form.submit class: "btn btn-success" %>
+  </div>
+<% end %>
